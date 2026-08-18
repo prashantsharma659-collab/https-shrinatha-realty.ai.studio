@@ -1,0 +1,6 @@
+{
+  "name": "Shrinatha Realty",
+  "description": "Tradition in Trust. Intelligence in Property. Comprehensive Real Estate Platform, Dholera Investment Hub, Tax & Stamp Duty Estimator, CRM & AI Assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
